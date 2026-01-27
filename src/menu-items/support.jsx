@@ -22,10 +22,24 @@ const support = {
       icon: icons.ChromeOutlined
     },
     {
+      id: 'modals',
+      title: 'Modals',
+      type: 'item',
+      url: '/modals',
+      icon: icons.ChromeOutlined
+    },
+    {
       id: 'register-property',
       title: 'Register Property',
       type: 'item',
       url: '/register-property',
+      icon: icons.ChromeOutlined
+    },
+    {
+      id: 'properties',
+      title: 'Properties',
+      type: 'item',
+      url: '/properties',
       icon: icons.ChromeOutlined
     },
     {

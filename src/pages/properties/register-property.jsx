@@ -21,7 +21,7 @@ import {
 } from '@mui/material';
 import MainCard from 'components/MainCard';
 
-const steps = ['Property Details', 'Owner Details', 'Facilities', 'Images', 'Plan', 'Preview'];
+const steps = ['Property Details', 'Rent Details', 'Owner Details', 'Facilities', 'Images', 'Plan', 'Preview'];
 
 const propertyTypes = ['Single Room', '1RK', '1BHK', '2BHK', '3BHK', 'Villa'];
 const rentTypes = ['Day wise', 'Weekly', 'Monthly', 'Quarterly', '6 months', '1 year'];

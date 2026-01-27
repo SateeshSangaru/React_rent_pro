@@ -3,6 +3,7 @@ import { lazy } from 'react';
 // project imports
 import Loadable from 'components/Loadable';
 import DashboardLayout from 'layout/Dashboard';
+import { Modal } from '@mui/material';
 
 // render- Dashboard
 const DashboardDefault = Loadable(lazy(() => import('pages/dashboard/default')));
@@ -15,6 +16,8 @@ const Shadow = Loadable(lazy(() => import('pages/component-overview/shadows')));
 // render - sample page
 const SamplePage = Loadable(lazy(() => import('pages/extra-pages/sample-page')));
 const RegisterProperty = Loadable(lazy(() => import('pages/properties/register-property')));
+const Properties = Loadable(lazy(() => import('pages/properties/properties')));
+const Modals = Loadable(lazy(() => import('../modal_sytems/models')));
 
 // ==============================|| MAIN ROUTING ||============================== //
 
@@ -52,8 +55,15 @@ const MainRoutes = {
       element: <SamplePage />
     },
     {
+      path: 'modals',
+      element: <Modals />
+    },
+    {
       path: 'register-property',
       element : <RegisterProperty />
+    },{
+      path: 'properties',
+      element : <Properties />
     }
   ]
 };
