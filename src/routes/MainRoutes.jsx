@@ -18,6 +18,14 @@ const SamplePage = Loadable(lazy(() => import('pages/extra-pages/sample-page')))
 const RegisterProperty = Loadable(lazy(() => import('pages/properties/register-property')));
 const Properties = Loadable(lazy(() => import('pages/properties/properties')));
 const Modals = Loadable(lazy(() => import('../modal_sytems/models')));
+const Plans = Loadable(
+  lazy(() =>
+    import('../pages/plans/plans').then((module) => ({
+      default: module.Plans
+    }))
+  )
+);
+
 
 // ==============================|| MAIN ROUTING ||============================== //
 
@@ -61,9 +69,14 @@ const MainRoutes = {
     {
       path: 'register-property',
       element : <RegisterProperty />
-    },{
+    },
+    {
       path: 'properties',
       element : <Properties />
+    },
+    {
+      path: 'plans',
+      element : <Plans />
     }
   ]
 };

@@ -43,6 +43,13 @@ const support = {
       icon: icons.ChromeOutlined
     },
     {
+      id: 'plans',
+      title: 'Plans',
+      type: 'item',
+      url: '/plans',
+      icon: icons.ChromeOutlined
+    },
+    {
       id: 'documentation',
       title: 'Documentation',
       type: 'item',
